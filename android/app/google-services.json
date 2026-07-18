@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776911954196",
+    "project_id": "we-home-64ee0",
+    "storage_bucket": "we-home-64ee0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776911954196:android:2bd1e08ae817c10f8d6201",
+        "android_client_info": {
+          "package_name": "com.example.testapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF7hbGSmDXQ_j4NpQW9_vjDmB5k6V98mQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

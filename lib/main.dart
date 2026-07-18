@@ -9,20 +9,16 @@ void main() {
   runApp(
     MultiProvider(
       providers: [
-        ChangeNotifierProvider(
-          create: (_) => CartService(),
-        ),
-        ChangeNotifierProvider(
-          create: (_) => WishlistService(),
-        ),
+        ChangeNotifierProvider(create: (_) => CartService()),
+        ChangeNotifierProvider(create: (_) => WishlistService()),
       ],
-      child: const MyApp(),
+      child: const WeHomeApp(),
     ),
   );
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class WeHomeApp extends StatelessWidget {
+  const WeHomeApp({super.key});
 
   @override
   Widget build(BuildContext context) {
